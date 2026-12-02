@@ -1,2 +1,12 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Host/Host.csproj" />
+    <Project Path="src/Shared.Kernel/Shared.Kernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Features/" />
+  <Folder Name="/src/Features/Tickets/">
+    <Project Path="src/Features/Tickets/Tickets.Contracts/Tickets.Contracts.csproj" />
+    <Project Path="src/Features/Tickets/Tickets.Tests/Tickets.Tests.csproj" />
+    <Project Path="src/Features/Tickets/Tickets/Tickets.csproj" />
+  </Folder>
 </Solution>
