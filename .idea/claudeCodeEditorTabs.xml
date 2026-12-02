@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="1f499a63-1e7f-48ab-a719-e54ee8559131" />
+    <option name="openSessionIds">
+      <list>
+        <option value="1f499a63-1e7f-48ab-a719-e54ee8559131" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="1f499a63-1e7f-48ab-a719-e54ee8559131" value="/switch-account" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="1f499a63-1e7f-48ab-a719-e54ee8559131" value="Claude Code" />
+      </map>
+    </option>
+  </component>
+</project>
