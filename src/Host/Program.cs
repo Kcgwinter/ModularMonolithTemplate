@@ -1,8 +1,10 @@
 using Shared;
+using Shared.Errors;
 using Shared.Health;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddSharedErrorHandling();
 
 //Add Modules to Main Program
 var modules = new IModule[]
@@ -18,6 +20,11 @@ foreach (var module in modules)
 
 
 var app = builder.Build();
+
+app.UseExceptionHandler();
+app.UseAuthentication();
+app.UseAuthorization();
+
 
 app.MapGet("/", () => "Hello World!");
 app.MapGet("/healthz", () => "Healthy");
