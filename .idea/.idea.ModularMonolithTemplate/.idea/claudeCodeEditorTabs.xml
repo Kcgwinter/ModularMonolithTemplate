@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="98e78e13-bebc-42fd-8ee7-712caec0257b" />
+    <option name="openSessionIds">
+      <list>
+        <option value="98e78e13-bebc-42fd-8ee7-712caec0257b" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="98e78e13-bebc-42fd-8ee7-712caec0257b" value="/sessions/fccd3b01-a6aa-4f52-b41d-5cdb1311160f" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="98e78e13-bebc-42fd-8ee7-712caec0257b" value="Dotnet test CI/CD for GitHub" />
+      </map>
+    </option>
+  </component>
+</project>
