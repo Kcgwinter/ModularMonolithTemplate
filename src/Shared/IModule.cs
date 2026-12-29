@@ -6,8 +6,8 @@ namespace Shared;
 
 public interface IModule
 {
-    public AddModule(IServiceCollection services, IConfiguration configuration);
-    public MapEndpoints(IEndpointRouteBuilder endpoints);
+    void AddModule(IServiceCollection services, IConfiguration configuration);
+    void MapEndpoints(IEndpointRouteBuilder endpoints);
     
 
 }
