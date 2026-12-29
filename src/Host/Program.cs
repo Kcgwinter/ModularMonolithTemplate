@@ -1,4 +1,5 @@
 using Shared;
+using Shared.Health;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,6 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 //Add Modules to Main Program
 var modules = new IModule[]
 {
+    new HealthChecksExtensions(),
     // new TestModule();
 };
 
