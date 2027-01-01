@@ -22,8 +22,8 @@ foreach (var module in modules)
 var app = builder.Build();
 
 app.UseExceptionHandler();
-app.UseAuthentication();
-app.UseAuthorization();
+// app.UseAuthentication();
+// app.UseAuthorization();
 
 
 app.MapGet("/", () => "Hello World!");
